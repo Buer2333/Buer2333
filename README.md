@@ -9,11 +9,11 @@
 #### 最新更新
 
 <!-- latest:start -->
-- 2026-11-25 [NO.31 古人摸鱼，被画进了千里江山图](https://shiningforu.com/diary/afterwork/)
-- 2026-11-24 [NO.30 谁懂！！对抗性审查在agent中的含金量](https://shiningforu.com/diary/balls/)
-- 2026-11-23 [NO.29 一千个冬天，长这样](https://shiningforu.com/diary/december/)
-- 2026-11-22 [NO.28 这块巧克力出厂就少一格，亏了吗](https://shiningforu.com/diary/last-square/)
-- 2026-11-20 [NO.27 GTA6满街广告牌，为啥一块都不卖](https://shiningforu.com/diary/gta-noads/)
+- 2026-12-01 [NO.36 今年定的目标，打勾了几个？先别急🫠](https://shiningforu.com/diary/year-365/)
+- 2026-11-30 [NO.35 清完又长回来？九百年前西湖这样解](https://shiningforu.com/diary/west-lake/)
+- 2026-11-28 [NO.34 一个参数拧出四层宇宙，最后三秒太疯了](https://shiningforu.com/diary/four-layer-dream/)
+- 2026-11-27 [NO.33 为什么iPhone总觉得顺眼？全藏在角里](https://shiningforu.com/diary/apple-corner/)
+- 2026-11-26 [NO.32 米其林三星的真正含义，藏在1900年](https://shiningforu.com/diary/michelin/)
 <!-- latest:end -->
 
 [全部内容](https://shiningforu.com) · [RSS](https://shiningforu.com/rss.xml)
