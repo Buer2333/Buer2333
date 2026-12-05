@@ -9,11 +9,11 @@
 #### 最新更新
 
 <!-- latest:start -->
+- 2026-12-05 [NO.39 上学不许像AI，上班嫌你不够像😶](https://shiningforu.com/diary/fanyi/)
+- 2026-12-04 [NO.38 郭源潮里那个少年，后来去哪了🍂](https://shiningforu.com/diary/guoyuanchao/)
 - 2026-12-02 [NO.37 那条线画到后来，变成了这个😶](https://shiningforu.com/diary/own-line/)
 - 2026-12-01 [NO.36 今年定的目标，打勾了几个？先别急🫠](https://shiningforu.com/diary/year-365/)
 - 2026-11-30 [NO.35 清完又长回来？九百年前西湖这样解](https://shiningforu.com/diary/west-lake/)
-- 2026-11-28 [NO.34 一个参数拧出四层宇宙，最后三秒太疯了](https://shiningforu.com/diary/four-layer-dream/)
-- 2026-11-27 [NO.33 为什么iPhone总觉得顺眼？全藏在角里](https://shiningforu.com/diary/apple-corner/)
 <!-- latest:end -->
 
 [全部内容](https://shiningforu.com) · [RSS](https://shiningforu.com/rss.xml)
