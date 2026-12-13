@@ -9,11 +9,11 @@
 #### 最新更新
 
 <!-- latest:start -->
+- 2026-12-11 [NO.42 年底的还行，换个角度看是另外两个字](https://shiningforu.com/diary/still-ok/)
 - 2026-12-08 [NO.40 被我的 AI 员工自信到了😮‍💨](https://shiningforu.com/diary/pass-wall/)
 - 2026-12-05 [NO.39 上学不许像AI，上班嫌你不够像😶](https://shiningforu.com/diary/fanyi/)
 - 2026-12-04 [NO.38 郭源潮里那个少年，后来去哪了🍂](https://shiningforu.com/diary/guoyuanchao/)
 - 2026-12-02 [NO.37 那条线画到后来，变成了这个😶](https://shiningforu.com/diary/own-line/)
-- 2026-12-01 [NO.36 今年定的目标，打勾了几个？先别急🫠](https://shiningforu.com/diary/year-365/)
 <!-- latest:end -->
 
 [全部内容](https://shiningforu.com) · [RSS](https://shiningforu.com/rss.xml)
