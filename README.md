@@ -9,11 +9,11 @@
 #### 最新更新
 
 <!-- latest:start -->
+- 2026-12-17 [NO.47 连便利贴都比我准时](https://shiningforu.com/diary/clock-out/)
+- 2026-12-16 [NO.46 原来粤语版，还没放下](https://shiningforu.com/diary/same-melody/)
 - 2026-12-15 [NO.45 总觉得再坚持一下就好的人，真累](https://shiningforu.com/diary/ladder-road/)
 - 2026-12-14 [NO.44 别催了，在充了](https://shiningforu.com/diary/low-battery/)
 - 2026-12-12 [NO.43 年终总结我就交这个](https://shiningforu.com/diary/unroll/)
-- 2026-12-11 [NO.42 年底的还行，换个角度看是另外两个字](https://shiningforu.com/diary/still-ok/)
-- 2026-12-10 [NO.41 开了两次百日挑战，今年还是事事无成](https://shiningforu.com/diary/my-seat/)
 <!-- latest:end -->
 
 [全部内容](https://shiningforu.com) · [RSS](https://shiningforu.com/rss.xml)
