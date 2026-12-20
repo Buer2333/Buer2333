@@ -9,11 +9,11 @@
 #### 最新更新
 
 <!-- latest:start -->
+- 2026-12-20 [NO.50 东南角那袋旺旺，你摆好了没？](https://shiningforu.com/diary/wangwang/)
+- 2026-12-19 [NO.49 小时候吵着去麦当劳，其实是为了它](https://shiningforu.com/diary/happy-meal/)
 - 2026-12-18 [NO.48 这个点，对面那扇窗还亮着](https://shiningforu.com/diary/night-windows/)
 - 2026-12-17 [NO.47 连便利贴都比我准时](https://shiningforu.com/diary/clock-out/)
 - 2026-12-16 [NO.46 原来粤语版，还没放下](https://shiningforu.com/diary/same-melody/)
-- 2026-12-15 [NO.45 总觉得再坚持一下就好的人，真累](https://shiningforu.com/diary/ladder-road/)
-- 2026-12-14 [NO.44 别催了，在充了](https://shiningforu.com/diary/low-battery/)
 <!-- latest:end -->
 
 [全部内容](https://shiningforu.com) · [RSS](https://shiningforu.com/rss.xml)
