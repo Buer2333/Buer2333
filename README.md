@@ -9,11 +9,11 @@
 #### 最新更新
 
 <!-- latest:start -->
+- 2026-12-25 [NO.54 后来呢](https://shiningforu.com/diary/reunion/)
 - 2026-12-24 [NO.52 平安夜还在接电话的，举个手🙋](https://shiningforu.com/diary/xmas-blocks/)
 - 2026-12-23 [NO.53 别装了，你就等着晒那张年度报告呢](https://shiningforu.com/diary/year-report/)
 - 2026-12-21 [NO.51 可口可乐没发明圣诞老人，它只做了一件事](https://shiningforu.com/diary/santa-ad/)
 - 2026-12-20 [NO.50 东南角那袋旺旺，你摆好了没？](https://shiningforu.com/diary/wangwang/)
-- 2026-12-19 [NO.49 小时候吵着去麦当劳，其实是为了它](https://shiningforu.com/diary/happy-meal/)
 <!-- latest:end -->
 
 [全部内容](https://shiningforu.com) · [RSS](https://shiningforu.com/rss.xml)
