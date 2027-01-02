@@ -9,11 +9,11 @@
 #### 最新更新
 
 <!-- latest:start -->
+- 2027-01-01 [NO.60 它是不是偷看我手机了](https://shiningforu.com/diary/first-stick/)
 - 2026-12-31 [NO.59 这一秒能不能折现](https://shiningforu.com/diary/one-second/)
 - 2026-12-30 [NO.58 别找了，就是我](https://shiningforu.com/diary/class-party/)
 - 2026-12-29 [NO.57 跟领导说是蚊子干的，他能信吗](https://shiningforu.com/diary/gpu-bug/)
 - 2026-12-28 [NO.56 我修电脑也是这招](https://shiningforu.com/diary/three-days/)
-- 2026-12-26 [NO.55 2021年的日历，先别扔](https://shiningforu.com/diary/same-calendar/)
 <!-- latest:end -->
 
 [全部内容](https://shiningforu.com) · [RSS](https://shiningforu.com/rss.xml)
